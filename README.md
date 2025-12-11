@@ -71,8 +71,8 @@ The application is deployed across three tiers:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/ajitinamdar-tech/three-tier-architecture-aws-terraform.git
-   cd three-tier-architecture-aws-terraform
+   git clone https://github.com/MOE116/3-Tier-Architecture-AWS-Terraform.git
+   cd 3-Tier-Architecture-AWS-Terraform
    ```
 
 2. **Run the setup script**
@@ -113,10 +113,6 @@ chmod +x cleanup.sh
 3. Commit your changes
 4. Push to the branch
 5. Create a Pull Request
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
 
 ## Acknowledgments
 
